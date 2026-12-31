@@ -19,6 +19,21 @@ My strongest stack is **Shopware 6 / PHP** on the backend and
 
 ## Selected projects
 
+- **[shopware-api-exporter](https://github.com/Aosdan/shopware-api-exporter)**
+  — dependency-free PHP tool exporting Shopware 6 products to CSV via the
+  Admin API (OAuth2, pagination, demo mode, tests)
+- **[job-application-tracker](https://github.com/Aosdan/job-application-tracker)**
+  — local-first Next.js/TypeScript/Tailwind board for applications,
+  statuses and follow-ups
+- **[wordpress-update-checker](https://github.com/Aosdan/wordpress-update-checker)**
+  — prioritised WordPress plugin/theme update report from a WP-CLI
+  inventory (TypeScript, tests)
+- **[job-alert-filter](https://github.com/Aosdan/job-alert-filter)**
+  — filters and ranks job-alert exports against my own criteria, with a
+  reason for every result (TypeScript, tests)
+- **[facebook-leads-automation](https://github.com/Aosdan/facebook-leads-automation)**
+  — documented Make/Zapier pipeline delivering Facebook leads to Gmail,
+  with deduplication and error handling
 - **[storyblokNext.js](https://github.com/Aosdan/storyblokNext.js)**
   — Next.js + Storyblok headless CMS project with Tailwind CSS
 
